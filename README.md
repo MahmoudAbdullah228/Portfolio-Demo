@@ -18,6 +18,8 @@ Portfolio/
 ├── index.html          # Main HTML file
 ├── styles.css          # CSS styles and animations
 ├── script.js           # JavaScript functionality
+├── Images/             # Project images
+│   └── My_photo.jpg    # Profile photo
 └── README.md           # This file
 ```
 
@@ -58,6 +60,7 @@ Customize the appearance in `styles.css`:
 - **HTML5**: Semantic markup
 - **CSS3**: Modern styling with Flexbox and Grid
 - **JavaScript**: Interactive functionality
+- **Bootstrap 5**: Responsive framework
 - **Font Awesome**: Icons
 - **Google Fonts**: Typography
 
@@ -123,10 +126,11 @@ Feel free to fork this project and customize it for your own portfolio!
 ## 📞 Contact
 
 Mahmoud Abdullah
-- Email: mahmoud.abdullah@email.com
-- LinkedIn: [Your LinkedIn]
-- GitHub: [Your GitHub]
+- Email: mahmoudabdullah2284@email.com
+- Phone: +20 1149679798
+- Location: Cairo, Egypt
+- GitHub: [MahmoudAbdullah228](https://github.com/MahmoudAbdullah228)
 
 ---
 
-**Note**: Remember to replace all placeholder content with your actual information before deploying! 
+**Note**: Remember to replace all placeholder content with your actual information before deploying!
